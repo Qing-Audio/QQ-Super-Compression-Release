@@ -61,19 +61,38 @@ Each mode remembers its own settings for comparison. Clipper/Limiter Output LINK
 
 ## 授权说明 / License
 
-QQ Super Compression 1.5.1 is distributed as proprietary binary software. Qing Audio publishes the compiled plug-ins and manuals for users to download and install. Commercial use requires separate authorization from Qing Audio. No source-code rights are granted with this release. Third-party components remain subject to their own licenses. Earlier versions distributed under other terms remain subject to those terms.
+QQ Super Compression 1.5.3 is distributed as proprietary binary software. Qing Audio publishes the compiled plug-ins and manuals for users to download and install. Commercial use requires separate authorization from Qing Audio. No source-code rights are granted with this release. Third-party components remain subject to their own licenses. Earlier versions distributed under other terms remain subject to those terms.
 
-QQ Super Compression 1.5.1 采用闭源方式分发。清 Audio 提供编译好的插件和说明书，供用户下载、安装。商业使用须另行取得清 Audio 授权。本版本不授予源码使用权。第三方组件适用各自的许可。已按其他条款分发的旧版本继续适用原条款。
+QQ Super Compression 1.5.3 采用闭源方式分发。Qing Audio 提供编译好的插件和说明书，供用户下载、安装。商业使用须另行取得Qing Audio 授权。本版本不授予源码使用权。第三方组件适用各自的许可。已按其他条款分发的旧版本继续适用原条款。
 
-## 下载 / Downloads
+## 最新版本下载 / Latest downloads
 
-历史版本正迁入本页。下载已上线的版本请见页末「历史成品下载」。
+**下载入口已迁移。** QQ Super Compression 现由 Qing Audio 通过本仓库发布插件和说明书。以前收藏的源码仓库链接需要登录并具备访问权限。历史成品已经迁入 Releases，各页标明原发布日期，文件沿用当时的许可。
 
-Previous releases are being restored here. Available packages are listed under Previous releases below.
+**Downloads have moved.** Qing Audio now distributes QQ Super Compression plug-ins and manuals here. The former source repository requires private access. Historical releases retain their original files, publication dates and terms.
+
+[1.5.0 · 已发布的最近版本 / Latest available download](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/tag/v1.5.0)
+
+Windows 选 x64 VST3；Mac 上的 VST3 按宿主架构选择，Logic Pro 选 Universal 2 AU。安装说明和用户手册可单独下载。
+
+Choose Windows x64 VST3, the Mac VST3 that matches your host, or Universal 2 AU for Logic Pro. Download the installation guide and user manual in your preferred language.
 
 ## 版本更新历史 / Version history
 
-以下保留各版本当时的变化；当前用法以 1.5.0 说明书为准。 / Entries describe changes at the time of each version; use the 1.5.0 manuals for current operation.
+### 1.5.3 · 2026-11-27 · Stable
+
+- 中文：Alt 单击主阈值推子（Mac 使用 Option）时，Clipper 和 Limiter 复位到 0 dB，Compressor 复位到 −90 dB。Limiter 双压 UP 和 DOWN 分别为 −90 dB 和 0 dB。阈值读数的悬停说明现在显示对应的复位值。
+- English: Alt-click the main Threshold fader (Option-click on Mac) to return it to 0 dB in Clipper or Limiter, or −90 dB in Compressor. In Limiter Dual, UP returns to −90 dB and DOWN to 0 dB. The threshold readout tooltip now gives the reset value for the active control.
+
+### 1.5.2 · 2026-11-27
+
+- 中文：ECO 每次打开面板都重新测量。播放中打开时，Display、Limiter 输出 LUFS-I 和 Match 从开窗后的音频开始累计。有足够的新音频就可以做响度匹配。停播时重开先清空旧读数。
+- English: ECO starts a fresh measurement each time the editor opens. During playback the Display, Limiter output LUFS-I and Match use the audio received since opening. Match becomes available when enough new audio has been measured. Reopening while stopped clears the previous readouts.
+
+### 1.5.1 · 2026-11-27 · Stable
+
+- **中文**　FULL 会在界面关闭时保留最近约 8 秒的 Display 曲线。无论是播放中第一次打开界面，还是关窗后再次打开，都可以直接看到刚才经过的声音。ECO 重新开窗后从新音频开始绘图。
+- **English**　FULL retains about eight seconds of Display history while the editor is closed. Open it for the first time during playback or reopen it later to see the signal that just passed. ECO starts a fresh graph when the editor reopens.
 
 ### 1.5.0 — 2026-11-03 — Stable
 
@@ -330,4 +349,4 @@ Window changes detection duration at fixed latency. SAFE may attenuate audio aro
 
 ## 历史成品下载 / Previous releases
 
-[所有公开版本与附件 / All releases and downloads](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases)
+[历史版本与附件 / Browse all releases](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases)
