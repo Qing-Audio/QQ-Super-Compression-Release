@@ -85,6 +85,10 @@ Choose one installer. Use the x64 MSI on Windows. On Mac, choose Apple Silicon f
 - [QQ.Super.Compression.1.5.3.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.User.Manual.Chinese.pdf)
 - [QQ.Super.Compression.1.5.3.User.Manual.English.pdf](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.User.Manual.English.pdf)
 
+GitHub 自动生成的 “Source code” 压缩包只包含公开下载页的文件。请从上方选择安装包。
+
+GitHub’s automatic “Source code” archives contain the public download page. Choose an installer above to install the plug-in.
+
 ## 版本更新历史 / Version history
 
 ### 1.5.3 · 2026-11-27 · Stable
