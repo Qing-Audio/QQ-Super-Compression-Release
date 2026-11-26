@@ -71,15 +71,25 @@ QQ Super Compression 1.5.3 采用闭源方式分发。Qing Audio 提供编译好
 
 **Downloads have moved.** Qing Audio now distributes QQ Super Compression plug-ins and manuals here. The former source repository requires private access. Historical releases retain their original files, publication dates and terms.
 
-[1.5.0 · 已发布的最近版本 / Latest available download](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/tag/v1.5.0)
+**1.5.3 Stable**
 
-Windows 选 x64 VST3；Mac 上的 VST3 按宿主架构选择，Logic Pro 选 Universal 2 AU。安装说明和用户手册可单独下载。
+选择一个安装包。Windows 选 x64 MSI。Mac 原生 Apple Silicon 宿主选 Apple Silicon PKG；Intel Mac 或 Rosetta 下的 Intel 宿主选 Intel PKG。两个 Mac 包均含对应的 VST3 和 Universal 2 AU。安装时会自动升级旧版，工程与预置保留。
 
-Choose Windows x64 VST3, the Mac VST3 that matches your host, or Universal 2 AU for Logic Pro. Download the installation guide and user manual in your preferred language.
+Choose one installer. Use the x64 MSI on Windows. On Mac, choose Apple Silicon for a native host or Intel for an Intel or Rosetta host. Each Mac installer includes the matching VST3 and Universal 2 AU. Installation automatically upgrades the previous version and preserves projects and presets.
+
+- [QQ.Super.Compression.1.5.3.Windows.x64.Setup.msi](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.Windows.x64.Setup.msi)
+- [QQ.Super.Compression.1.5.3.macOS.Apple.Silicon.Setup.pkg](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.macOS.Apple.Silicon.Setup.pkg)
+- [QQ.Super.Compression.1.5.3.macOS.Intel.Setup.pkg](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.macOS.Intel.Setup.pkg)
+- [QQ.Super.Compression.1.5.3.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.Installation.Guide.Chinese.txt)
+- [QQ.Super.Compression.1.5.3.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.Installation.Guide.English.txt)
+- [QQ.Super.Compression.1.5.3.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.User.Manual.Chinese.pdf)
+- [QQ.Super.Compression.1.5.3.User.Manual.English.pdf](https://github.com/Qing-Audio/QQ-Super-Compression-Release/releases/download/v1.5.3/QQ.Super.Compression.1.5.3.User.Manual.English.pdf)
 
 ## 版本更新历史 / Version history
 
 ### 1.5.3 · 2026-11-27 · Stable
+
+- 交付方式改为可自动升级旧版的 Windows 和 macOS 安装包。 / Windows and macOS installers now automatically replace older plug-in versions.
 
 - 中文：Alt 单击主阈值推子（Mac 使用 Option）时，Clipper 和 Limiter 复位到 0 dB，Compressor 复位到 −90 dB。Limiter 双压 UP 和 DOWN 分别为 −90 dB 和 0 dB。阈值读数的悬停说明现在显示对应的复位值。
 - English: Alt-click the main Threshold fader (Option-click on Mac) to return it to 0 dB in Clipper or Limiter, or −90 dB in Compressor. In Limiter Dual, UP returns to −90 dB and DOWN to 0 dB. The threshold readout tooltip now gives the reset value for the active control.
