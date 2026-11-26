@@ -1,5 +1,11 @@
 # QQ Super Compression · 超级压缩
 
+<!-- qing-series-migration -->
+> 本产品的新版本、安装包和中英文手册已迁至[超级压缩系列统一下载页](https://github.com/Qing-Audio/QQ-Super-Compression-Series-Release/releases/latest)。[历史成品](https://github.com/Qing-Audio/QQ-Super-Compression-Series-Release/blob/main/HISTORY.md)按产品和版本列出。
+>
+> Current installers and manuals are available from the [series download page](https://github.com/Qing-Audio/QQ-Super-Compression-Series-Release/releases/latest). [Past downloads](https://github.com/Qing-Audio/QQ-Super-Compression-Series-Release/blob/main/HISTORY.md) are listed by product and version.
+
+
 **QQ Super Compression 是 Qing Audio 为人声、乐器、总线和母带设计的动态处理插件，把压缩、细节提升、强力下压和最终峰值控制放在同一个界面里。** 它提供 Compressor、Clipper、Limiter 三种处理模式，以及 Classic、Super 两种动态曲线：你可以收住过大的起伏，也可以用向上压缩提起选定的轻声细节，或在双压模式中同时安排上压与下压。它的特别之处，是用 Lookahead 与 Window 来调整动态响应：动态核心不使用传统 Attack / Release 旋钮，Window 可以在延迟不变的情况下连续调整，让你直接听出音头、尾音和染色的变化。ST 模式同时提供 L/R Link 与 M/S Link，用一组参数就能探索左右、中侧不同的压缩关联。可实时重算的 Display、响度 Match 和 A/B 对比，则帮助你把看到的变化与听到的声音联系起来，找到适合素材的处理方式。
 
 **QQ Super Compression by Qing Audio brings compression, detail enhancement, strong downward processing and final peak control into one plug-in for vocals, instruments, buses and mastering.** Its Compressor, Clipper and Limiter modes share a choice of Classic and Super curves. Tame large level changes, lift selected quieter details with upward compression, or combine upward and downward processing in Dual mode. The dynamics core uses Lookahead and Window instead of conventional Attack and Release controls; changing Window at a fixed latency lets you compare transients, tails and coloration continuously. In ST mode, separate L/R Link and M/S Link controls explore stereo relationships with one set of parameters. A Display that recalculates retained history, loudness Match and A/B comparison help connect the changes you see with the sound you hear.
